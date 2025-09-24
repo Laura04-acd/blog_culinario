@@ -1,0 +1,84 @@
+*{
+  margin:0px;
+}
+header{
+  background:#F6CFFF;
+  width: 1390px;
+  height: 70px;
+}
+nav{
+  background:#BEDBFF;
+  width: 1400px;
+  height: 30px;
+}
+main{
+  background:#F6CFFF;
+  width: 1400px;
+  height: 1240px;
+}
+footer{
+  background:#BEDBFF;
+  width: 1400px;
+  height: 30px;
+}
+.foo1{
+  background:#BEDBFF;
+  width: 1400px;
+  height: 30px;
+}
+.foo2{
+  background:#BEDBFF;
+  width: 1400px;
+  height: 30px;
+}
+.foo3{
+  background:#BEDBFF;
+  width: 1400px;
+  height: 30px;
+}
+.foo4{
+  background:#BEDBFF;
+  width: 1400px;
+  height: 30px;
+}
+.foo5{
+  background:#BEDBFF;
+  width: 1400px;
+  height: 30px;
+}
+h1{
+  background: #E590F9;
+  width: 1400px;
+  height: 100px;
+  font-family: inherit;
+}
+.main1{
+  background:#F6CFFF;
+  width: 1400px;
+  height: 750px;
+}
+.main2{
+  background:#F6CFFF;
+  width: 1400px;
+  height: 650px;
+}
+.main3{
+  background:#F6CFFF;
+  width: 1400px;
+  height: 650px;
+}
+.main4{
+  background:#F6CFFF;
+  width: 1400px;
+  height: 650px;
+}
+.main5{
+  background:#F6CFFF;
+  width: 1400px;
+  height: 550px;
+}
+.header1{
+  background:#F6CFFF;
+  width: 1400px;
+  height: 30px;
+}
